@@ -1,18 +1,22 @@
 {
   "nazareth/facebook": {
-    "status": "started",
-    "at": "2027-01-01T18:15:24+00:00"
+    "status": "published",
+    "id": "627939110693318_1214121021150033",
+    "at": "2027-01-01T18:15:31+00:00"
   },
   "nazareth/instagram": {
-    "status": "started",
-    "at": "2027-01-01T18:15:24+00:00"
+    "status": "published",
+    "id": "17997710130095776",
+    "at": "2027-01-01T18:15:38+00:00"
   },
   "tamra/facebook": {
-    "status": "started",
-    "at": "2027-01-01T18:15:24+00:00"
+    "status": "published",
+    "id": "437450026798319_1857642973035806",
+    "at": "2027-01-01T18:15:44+00:00"
   },
   "tamra/instagram": {
-    "status": "started",
-    "at": "2027-01-01T18:15:24+00:00"
+    "status": "published",
+    "id": "17908051746376893",
+    "at": "2027-01-01T18:15:56+00:00"
   }
 }
