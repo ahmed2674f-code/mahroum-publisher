@@ -24,6 +24,8 @@ This repository is public, because Instagram downloads images from a public link
 3. Run `python publish.py --validate`.
 4. Set `approved` to `true` only after Ahmed approves the exact image, text, price, pages and time.
 
+Write phone numbers without a hyphen (`0503178567`). Facebook shows `050-3178567` reversed inside Arabic text.
+
 `type` is `post` (1 to 10 images) or `story` (1 image, no caption). Israel is `+02:00` in winter and `+03:00` in summer.
 
 ## Results

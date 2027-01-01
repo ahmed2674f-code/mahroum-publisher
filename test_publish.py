@@ -117,7 +117,7 @@ class PublishTest(unittest.TestCase):
         for change in (
             {"approved": "false"}, {"pages": ["shop"]}, {"networks": []}, {"caption": " "},
             {"images": ["../x.jpg"]}, {"images": ["c.jpg"]}, {"publish_at": "2027-01-05T18:00:00"},
-            {"pages": ["tamra", "tamra"]},
+            {"pages": ["tamra", "tamra"]}, {"caption": "050-3178567"},
         ):
             with self.subTest(change):
                 self.assertEqual(self.go(**change), 1)

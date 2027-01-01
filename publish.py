@@ -109,6 +109,8 @@ def load_post(path):
         problems.append("caption: text of up to 2200 characters")
     elif post.get("type") == "post" and not caption.strip():
         problems.append("caption: missing")
+    elif re.search(r"\d-\d", caption):
+        problems.append("caption: write phone numbers without '-', it flips them in Arabic text")
     return post, problems
 
 
